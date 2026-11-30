@@ -41,6 +41,9 @@ Features expose the bookkeeping trail PaySim fraud leaves: `errorOrig` and `erro
 
 Cost model: a missed fraud costs its transaction amount; a false alert costs a flat review cost of 50 currency units (stated assumption). At its cost-optimal threshold the Random Forest catches **every** test fraud with only 25 false alerts (precision 0.985, recall 1.000), which is why its total cost is just the review bill. Logistic Regression also ranks the top 620 perfectly, but its scores compress, so its cost-optimal threshold fires 5,052 alerts at 0.326 precision.
 
+
+Environment note: the table above is from the local run (scikit-learn 1.9.1). The Kaggle notebook commit of this project reproduces Random Forest at PR-AUC 1.000 and Gradient Boosting at 0.918; the small difference comes from library versions.
+
 ![Model comparison](charts/model_comparison.png)
 
 ![Precision-recall curves](charts/pr_curves.png)
