@@ -1,0 +1,5 @@
+model,features,roc_auc,pr_auc,precision_at_620_alerts,fraud_caught_in_budget,best_threshold,precision_at_threshold,recall_at_threshold,alerts_at_threshold,total_cost_at_threshold
+Logistic Regression,all,0.9928,0.9205,1.0,620,0.50925,0.3262,0.9964,5052,34999539.0
+Random Forest,all,1.0,1.0,1.0,620,0.01296,0.9851,1.0,1679,1250.0
+Gradient Boosting (HistGB),all,0.9938,0.986,0.9903,614,0.00233,0.9946,0.994,1653,24175534.0
+"Gradient Boosting, no balance-error features",no_error,0.9447,0.9286,0.9806,608,0.00295,0.9309,0.945,1679,49493207.0
