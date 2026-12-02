@@ -70,7 +70,7 @@ Removing the engineered balance-error features drops Gradient Boosting from PR-A
 
 ## Run it
 
-Kaggle: create a notebook, attach `ealaxi/paysim1`, and copy `notebooks/paysim_fraud_detection.ipynb` (it locates the CSV under `/kaggle/input` automatically). Full run takes roughly 20 minutes on a CPU kernel, most of it the Random Forest fit.
+Kaggle: run the published notebook, [Mobile Money Fraud Detection (PaySim)](https://www.kaggle.com/code/andikapratamazaid/mobile-money-fraud-detection-paysim) (dataset `ealaxi/paysim1` attached; it locates the CSV under `/kaggle/input` automatically). Full run takes roughly 20 minutes on a CPU kernel, most of it the Random Forest fit.
 
 Local:
 ```bash
